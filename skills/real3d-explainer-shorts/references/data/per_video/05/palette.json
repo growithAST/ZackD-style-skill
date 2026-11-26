@@ -1,0 +1,44 @@
+{
+ "video": "05 - 157M Views - Could Ancient Armor Stop Bullets? \ud83e\udd14.mp4",
+ "palette": [
+  {
+   "hex": "#98C8F7",
+   "share": 0.189
+  },
+  {
+   "hex": "#6BB2FC",
+   "share": 0.184
+  },
+  {
+   "hex": "#56575D",
+   "share": 0.16
+  },
+  {
+   "hex": "#75777D",
+   "share": 0.158
+  },
+  {
+   "hex": "#303135",
+   "share": 0.115
+  },
+  {
+   "hex": "#979FA5",
+   "share": 0.084
+  },
+  {
+   "hex": "#CE7E78",
+   "share": 0.072
+  },
+  {
+   "hex": "#E4DBD8",
+   "share": 0.038
+  }
+ ],
+ "backdrop": "#66B0FF",
+ "backdrop_frames": 0.17,
+ "L_mean": 57.6,
+ "L_p5": 22.6,
+ "L_p95": 81.2,
+ "sat_mean": 0.278,
+ "b_mean": -13.0
+}

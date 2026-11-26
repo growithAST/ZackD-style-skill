@@ -1,0 +1,16 @@
+{
+ "video": "13 - 115M Views - Why Bees Die After They Sting You \ud83d\ude33 (ouch).mp4",
+ "captions": 31,
+ "coverage": 0.84,
+ "dur_median": 0.67,
+ "dur_p10": 0.33,
+ "dur_p90": 1.0,
+ "top_med": 1442,
+ "bottom_med": 1506,
+ "box_h_med": 69,
+ "centre_y_med": 1471,
+ "centre_x_med": 540,
+ "width_med": 396,
+ "width_max": 689,
+ "per_10s": 13.01
+}

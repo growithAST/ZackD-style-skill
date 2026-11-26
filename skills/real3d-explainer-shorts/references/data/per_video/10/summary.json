@@ -1,0 +1,18 @@
+{
+ "video": "10 - 124M Views - Tootsie Rolls Used In War? \ud83e\udd28.mp4",
+ "fps": 29.97002997002997,
+ "frames": 1055,
+ "duration": 35.2,
+ "shots": 6,
+ "cuts_hard": 4,
+ "cuts_check": 1,
+ "cuts_flash": 0,
+ "cuts_whip": 0,
+ "cuts_flip": 0,
+ "relights": 5,
+ "shot_mean": 5.87,
+ "shot_median": 5.62,
+ "shot_min": 0.2,
+ "shot_max": 13.65,
+ "cuts_per_10s": 1.42
+}

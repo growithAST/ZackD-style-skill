@@ -1,0 +1,16 @@
+{
+ "video": "02 - 216M Views - How Splinters Get Unstuck \ud83d\ude32.mp4",
+ "captions": 46,
+ "coverage": 0.954,
+ "dur_median": 0.6,
+ "dur_p10": 0.2,
+ "dur_p90": 1.07,
+ "top_med": 1470,
+ "bottom_med": 1532,
+ "box_h_med": 66,
+ "centre_y_med": 1501,
+ "centre_x_med": 539,
+ "width_med": 480,
+ "width_max": 664,
+ "per_10s": 15.15
+}

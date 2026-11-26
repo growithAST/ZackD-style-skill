@@ -1,0 +1,44 @@
+{
+ "video": "15 - 114M Views - The Indestructible Sword Paradox \ud83e\udd2f.mp4",
+ "palette": [
+  {
+   "hex": "#3394E9",
+   "share": 0.151
+  },
+  {
+   "hex": "#575F44",
+   "share": 0.139
+  },
+  {
+   "hex": "#577595",
+   "share": 0.136
+  },
+  {
+   "hex": "#6AACE7",
+   "share": 0.134
+  },
+  {
+   "hex": "#ECECEF",
+   "share": 0.12
+  },
+  {
+   "hex": "#B2935B",
+   "share": 0.115
+  },
+  {
+   "hex": "#172C2A",
+   "share": 0.107
+  },
+  {
+   "hex": "#ACB7E5",
+   "share": 0.098
+  }
+ ],
+ "backdrop": "#3F96EE",
+ "backdrop_frames": 0.4,
+ "L_mean": 57.4,
+ "L_p5": 24.3,
+ "L_p95": 84.3,
+ "sat_mean": 0.476,
+ "b_mean": -11.1
+}

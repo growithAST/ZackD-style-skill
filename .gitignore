@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+*.blend1
+dist/_tmp/
+score_out/
+analysis_out/
+# never commit the reference videos or frames from them
+reference_videos/
+*.reference.mp4

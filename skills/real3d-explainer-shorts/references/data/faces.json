@@ -1,0 +1,92 @@
+{
+ "01": {
+  "face_share": 0.0,
+  "face_h_med": null,
+  "face_h_max": null
+ },
+ "02": {
+  "face_share": 0.0,
+  "face_h_med": null,
+  "face_h_max": null
+ },
+ "04": {
+  "face_share": 0.13,
+  "face_h_med": 0.069,
+  "face_h_max": 0.107
+ },
+ "05": {
+  "face_share": 0.13,
+  "face_h_med": 0.176,
+  "face_h_max": 0.186
+ },
+ "06": {
+  "face_share": 0.0,
+  "face_h_med": null,
+  "face_h_max": null
+ },
+ "07": {
+  "face_share": 0.1,
+  "face_h_med": 0.168,
+  "face_h_max": 0.215
+ },
+ "08": {
+  "face_share": 0.0,
+  "face_h_med": null,
+  "face_h_max": null
+ },
+ "10": {
+  "face_share": 0.13,
+  "face_h_med": 0.114,
+  "face_h_max": 0.228
+ },
+ "11": {
+  "face_share": 0.01,
+  "face_h_med": 0.157,
+  "face_h_max": 0.157
+ },
+ "12": {
+  "face_share": 0.0,
+  "face_h_med": null,
+  "face_h_max": null
+ },
+ "13": {
+  "face_share": 0.0,
+  "face_h_med": null,
+  "face_h_max": null
+ },
+ "14": {
+  "face_share": 0.05,
+  "face_h_med": 0.161,
+  "face_h_max": 0.39
+ },
+ "15": {
+  "face_share": 0.04,
+  "face_h_med": 0.198,
+  "face_h_max": 0.207
+ },
+ "16": {
+  "face_share": 0.11,
+  "face_h_med": 0.154,
+  "face_h_max": 0.174
+ },
+ "17": {
+  "face_share": 0.18,
+  "face_h_med": 0.104,
+  "face_h_max": 0.172
+ },
+ "18": {
+  "face_share": 0.01,
+  "face_h_med": 0.457,
+  "face_h_max": 0.457
+ },
+ "19": {
+  "face_share": 0.01,
+  "face_h_med": 0.089,
+  "face_h_max": 0.089
+ },
+ "20": {
+  "face_share": 0.01,
+  "face_h_med": 0.092,
+  "face_h_max": 0.092
+ }
+}

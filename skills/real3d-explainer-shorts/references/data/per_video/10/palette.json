@@ -1,0 +1,44 @@
+{
+ "video": "10 - 124M Views - Tootsie Rolls Used In War? \ud83e\udd28.mp4",
+ "palette": [
+  {
+   "hex": "#FCF4F4",
+   "share": 0.189
+  },
+  {
+   "hex": "#A18C82",
+   "share": 0.139
+  },
+  {
+   "hex": "#CDB4A3",
+   "share": 0.139
+  },
+  {
+   "hex": "#756762",
+   "share": 0.128
+  },
+  {
+   "hex": "#4B4342",
+   "share": 0.118
+  },
+  {
+   "hex": "#E1D2D9",
+   "share": 0.118
+  },
+  {
+   "hex": "#191B1D",
+   "share": 0.093
+  },
+  {
+   "hex": "#9EA9C3",
+   "share": 0.076
+  }
+ ],
+ "backdrop": "#C9D6ED",
+ "backdrop_frames": 0.27,
+ "L_mean": 62.7,
+ "L_p5": 21.2,
+ "L_p95": 92.1,
+ "sat_mean": 0.19,
+ "b_mean": 2.4
+}

@@ -1,0 +1,18 @@
+{
+ "video": "13 - 115M Views - Why Bees Die After They Sting You \ud83d\ude33 (ouch).mp4",
+ "fps": 29.97002997002997,
+ "frames": 714,
+ "duration": 23.82,
+ "shots": 6,
+ "cuts_hard": 2,
+ "cuts_check": 1,
+ "cuts_flash": 0,
+ "cuts_whip": 1,
+ "cuts_flip": 1,
+ "relights": 0,
+ "shot_mean": 3.97,
+ "shot_median": 2.79,
+ "shot_min": 0.2,
+ "shot_max": 11.91,
+ "cuts_per_10s": 2.1
+}

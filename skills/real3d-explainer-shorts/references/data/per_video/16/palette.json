@@ -1,0 +1,44 @@
+{
+ "video": "16 - 112M Views - How This Expensive Wood Is Made \ud83e\udd14.mp4",
+ "palette": [
+  {
+   "hex": "#353D34",
+   "share": 0.233
+  },
+  {
+   "hex": "#58564F",
+   "share": 0.15
+  },
+  {
+   "hex": "#1F2117",
+   "share": 0.143
+  },
+  {
+   "hex": "#ACA088",
+   "share": 0.122
+  },
+  {
+   "hex": "#857968",
+   "share": 0.114
+  },
+  {
+   "hex": "#7DA3BD",
+   "share": 0.094
+  },
+  {
+   "hex": "#C7C0B6",
+   "share": 0.077
+  },
+  {
+   "hex": "#507AA0",
+   "share": 0.068
+  }
+ ],
+ "backdrop": "#252628",
+ "backdrop_frames": 0.07,
+ "L_mean": 42.7,
+ "L_p5": 15.0,
+ "L_p95": 72.1,
+ "sat_mean": 0.278,
+ "b_mean": 2.9
+}

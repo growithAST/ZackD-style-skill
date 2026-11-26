@@ -1,0 +1,44 @@
+{
+ "video": "13 - 115M Views - Why Bees Die After They Sting You \ud83d\ude33 (ouch).mp4",
+ "palette": [
+  {
+   "hex": "#FCFCFB",
+   "share": 0.24
+  },
+  {
+   "hex": "#E0A07F",
+   "share": 0.211
+  },
+  {
+   "hex": "#EBC4A9",
+   "share": 0.185
+  },
+  {
+   "hex": "#C37F59",
+   "share": 0.161
+  },
+  {
+   "hex": "#E6D5CF",
+   "share": 0.085
+  },
+  {
+   "hex": "#7A5443",
+   "share": 0.045
+  },
+  {
+   "hex": "#9CA3B0",
+   "share": 0.038
+  },
+  {
+   "hex": "#2F1B15",
+   "share": 0.035
+  }
+ ],
+ "backdrop": "#F7F7F7",
+ "backdrop_frames": 0.32,
+ "L_mean": 76.0,
+ "L_p5": 42.3,
+ "L_p95": 89.0,
+ "sat_mean": 0.278,
+ "b_mean": 14.9
+}

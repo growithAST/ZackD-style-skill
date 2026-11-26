@@ -1,0 +1,18 @@
+{
+ "video": "14 - 114M Views - What Is The Purpose Of Your Uvula? \ud83e\udd14.mp4",
+ "fps": 30.0,
+ "frames": 939,
+ "duration": 31.3,
+ "shots": 3,
+ "cuts_hard": 0,
+ "cuts_check": 1,
+ "cuts_flash": 0,
+ "cuts_whip": 0,
+ "cuts_flip": 1,
+ "relights": 0,
+ "shot_mean": 10.43,
+ "shot_median": 3.97,
+ "shot_min": 1.67,
+ "shot_max": 25.67,
+ "cuts_per_10s": 0.64
+}

@@ -1,0 +1,16 @@
+{
+ "video": "04 - 158M Views - How Long Are Your Blood Vessels? \ud83e\udd14.mp4",
+ "captions": 50,
+ "coverage": 0.902,
+ "dur_median": 0.63,
+ "dur_p10": 0.27,
+ "dur_p90": 1.2,
+ "top_med": 1470,
+ "bottom_med": 1536,
+ "box_h_med": 65,
+ "centre_y_med": 1503,
+ "centre_x_med": 539,
+ "width_med": 541,
+ "width_max": 880,
+ "per_10s": 12.68
+}

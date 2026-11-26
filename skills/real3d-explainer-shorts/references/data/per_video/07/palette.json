@@ -1,0 +1,44 @@
+{
+ "video": "07 - 139M Views - Why One Shooter Gets A Blank Round \ud83d\ude27.mp4",
+ "palette": [
+  {
+   "hex": "#C1B1A7",
+   "share": 0.225
+  },
+  {
+   "hex": "#A3BBD1",
+   "share": 0.151
+  },
+  {
+   "hex": "#45423F",
+   "share": 0.123
+  },
+  {
+   "hex": "#241D16",
+   "share": 0.113
+  },
+  {
+   "hex": "#71645C",
+   "share": 0.112
+  },
+  {
+   "hex": "#73A9D4",
+   "share": 0.11
+  },
+  {
+   "hex": "#9A8F8A",
+   "share": 0.106
+  },
+  {
+   "hex": "#D1D1D2",
+   "share": 0.06
+  }
+ ],
+ "backdrop": "#7FA5CE",
+ "backdrop_frames": 0.49,
+ "L_mean": 56.4,
+ "L_p5": 29.8,
+ "L_p95": 75.6,
+ "sat_mean": 0.241,
+ "b_mean": -0.9
+}

@@ -1,0 +1,18 @@
+{
+ "video": "17 - 110M Views - Stuck In A Water Slide \ud83d\ude28.mp4",
+ "fps": 29.97002997002997,
+ "frames": 925,
+ "duration": 30.86,
+ "shots": 5,
+ "cuts_hard": 2,
+ "cuts_check": 1,
+ "cuts_flash": 0,
+ "cuts_whip": 1,
+ "cuts_flip": 0,
+ "relights": 1,
+ "shot_mean": 6.17,
+ "shot_median": 0.67,
+ "shot_min": 0.03,
+ "shot_max": 26.09,
+ "cuts_per_10s": 1.3
+}

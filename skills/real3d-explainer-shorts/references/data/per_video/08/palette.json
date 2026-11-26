@@ -1,0 +1,44 @@
+{
+ "video": "08 - 138M Views - Blown Veins \ud83d\ude1f (explained).mp4",
+ "palette": [
+  {
+   "hex": "#91CEF0",
+   "share": 0.24
+  },
+  {
+   "hex": "#E8BEA8",
+   "share": 0.159
+  },
+  {
+   "hex": "#0841A3",
+   "share": 0.158
+  },
+  {
+   "hex": "#4CB4E2",
+   "share": 0.117
+  },
+  {
+   "hex": "#C8131B",
+   "share": 0.105
+  },
+  {
+   "hex": "#42200E",
+   "share": 0.09
+  },
+  {
+   "hex": "#DC9572",
+   "share": 0.09
+  },
+  {
+   "hex": "#835148",
+   "share": 0.042
+  }
+ ],
+ "backdrop": null,
+ "backdrop_frames": 0.0,
+ "L_mean": 58.4,
+ "L_p5": 20.9,
+ "L_p95": 84.1,
+ "sat_mean": 0.612,
+ "b_mean": -4.8
+}

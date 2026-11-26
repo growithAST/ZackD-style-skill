@@ -1,0 +1,16 @@
+{
+ "video": "03 - 167M Views - The Reason The McFlurry Spoon Looks Weird \ud83d\ude2e.mp4",
+ "captions": 36,
+ "coverage": 0.98,
+ "dur_median": 0.57,
+ "dur_p10": 0.23,
+ "dur_p90": 1.13,
+ "top_med": 1421,
+ "bottom_med": 1474,
+ "box_h_med": 53,
+ "centre_y_med": 1447,
+ "centre_x_med": 539,
+ "width_med": 418,
+ "width_max": 705,
+ "per_10s": 15.37
+}

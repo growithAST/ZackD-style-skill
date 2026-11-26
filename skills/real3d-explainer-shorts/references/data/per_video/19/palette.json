@@ -1,0 +1,44 @@
+{
+ "video": "19 - 105M Views - How To Escape A Car Trunk \ud83e\udd14.mp4",
+ "palette": [
+  {
+   "hex": "#031D45",
+   "share": 0.309
+  },
+  {
+   "hex": "#020518",
+   "share": 0.188
+  },
+  {
+   "hex": "#083773",
+   "share": 0.18
+  },
+  {
+   "hex": "#075AB3",
+   "share": 0.118
+  },
+  {
+   "hex": "#9FBAE9",
+   "share": 0.088
+  },
+  {
+   "hex": "#518FDA",
+   "share": 0.063
+  },
+  {
+   "hex": "#7F5655",
+   "share": 0.028
+  },
+  {
+   "hex": "#EBEAF7",
+   "share": 0.026
+  }
+ ],
+ "backdrop": "#001C3A",
+ "backdrop_frames": 0.51,
+ "L_mean": 27.1,
+ "L_p5": 3.8,
+ "L_p95": 53.0,
+ "sat_mean": 0.798,
+ "b_mean": -28.7
+}

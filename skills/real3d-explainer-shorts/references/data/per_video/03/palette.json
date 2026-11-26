@@ -1,0 +1,44 @@
+{
+ "video": "03 - 167M Views - The Reason The McFlurry Spoon Looks Weird \ud83d\ude2e.mp4",
+ "palette": [
+  {
+   "hex": "#192232",
+   "share": 0.189
+  },
+  {
+   "hex": "#867371",
+   "share": 0.149
+  },
+  {
+   "hex": "#40251B",
+   "share": 0.146
+  },
+  {
+   "hex": "#62504A",
+   "share": 0.142
+  },
+  {
+   "hex": "#AD9493",
+   "share": 0.135
+  },
+  {
+   "hex": "#E4E1E4",
+   "share": 0.115
+  },
+  {
+   "hex": "#C7BCBB",
+   "share": 0.105
+  },
+  {
+   "hex": "#C93B2A",
+   "share": 0.02
+  }
+ ],
+ "backdrop": "#442830",
+ "backdrop_frames": 0.28,
+ "L_mean": 45.9,
+ "L_p5": 19.3,
+ "L_p95": 77.4,
+ "sat_mean": 0.306,
+ "b_mean": 3.0
+}

@@ -1,0 +1,16 @@
+{
+ "video": "19 - 105M Views - How To Escape A Car Trunk \ud83e\udd14.mp4",
+ "captions": 37,
+ "coverage": 0.951,
+ "dur_median": 0.67,
+ "dur_p10": 0.35,
+ "dur_p90": 0.99,
+ "top_med": 1470,
+ "bottom_med": 1540,
+ "box_h_med": 70,
+ "centre_y_med": 1504,
+ "centre_x_med": 539,
+ "width_med": 438,
+ "width_max": 684,
+ "per_10s": 14.18
+}

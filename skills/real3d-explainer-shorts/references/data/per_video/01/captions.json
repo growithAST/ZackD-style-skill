@@ -1,0 +1,16 @@
+{
+ "video": "01 - 255M Views - How Stitches Work \ud83d\ude2f.mp4",
+ "captions": 1,
+ "coverage": 0.026,
+ "dur_median": 0.8,
+ "dur_p10": 0.8,
+ "dur_p90": 0.8,
+ "top_med": 1098,
+ "bottom_med": 1130,
+ "box_h_med": 32,
+ "centre_y_med": 1114,
+ "centre_x_med": 537,
+ "width_med": 56,
+ "width_max": 56,
+ "per_10s": 0.32
+}

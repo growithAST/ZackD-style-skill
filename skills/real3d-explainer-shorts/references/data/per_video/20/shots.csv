@@ -1,0 +1,2 @@
+shot,start,end,dur,frames,L,L_p5,L_p95,L_std,a,b,sat,zoom_pct_per_s,pan_px_s,tilt_px_s,roll_deg,flow_px_f,jitter,sharp_med,sharp_min,blur_frames,camera
+1,0.0,28.962,28.962,868,64.9,31.9,88.2,18.3,11.3,10.2,0.28,-2.21,30.6,-53.9,240.93,3.84,3.62,495.0,219.7,3,pull-out + roll

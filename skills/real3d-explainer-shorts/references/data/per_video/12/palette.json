@@ -1,0 +1,44 @@
+{
+ "video": "12 - 120M Views - Saws That Stop For Fingers \ud83d\ude31 (How?).mp4",
+ "palette": [
+  {
+   "hex": "#9E662D",
+   "share": 0.215
+  },
+  {
+   "hex": "#1D160D",
+   "share": 0.144
+  },
+  {
+   "hex": "#CEC7C0",
+   "share": 0.129
+  },
+  {
+   "hex": "#ECA875",
+   "share": 0.108
+  },
+  {
+   "hex": "#93D4FE",
+   "share": 0.105
+  },
+  {
+   "hex": "#F0F2F2",
+   "share": 0.102
+  },
+  {
+   "hex": "#898C85",
+   "share": 0.1
+  },
+  {
+   "hex": "#504536",
+   "share": 0.096
+  }
+ ],
+ "backdrop": "#81CBFF",
+ "backdrop_frames": 0.11,
+ "L_mean": 57.5,
+ "L_p5": 15.1,
+ "L_p95": 91.5,
+ "sat_mean": 0.378,
+ "b_mean": 13.2
+}

@@ -1,0 +1,16 @@
+{
+ "video": "06 - 140M Views - An Island Of Toenail Clippings? \ud83e\udd2e.mp4",
+ "captions": 41,
+ "coverage": 0.533,
+ "dur_median": 0.27,
+ "dur_p10": 0.2,
+ "dur_p90": 0.73,
+ "top_med": 1470,
+ "bottom_med": 1533,
+ "box_h_med": 68,
+ "centre_y_med": 1500,
+ "centre_x_med": 540,
+ "width_med": 538,
+ "width_max": 970,
+ "per_10s": 14.04
+}

@@ -1,0 +1,16 @@
+{
+ "video": "15 - 114M Views - The Indestructible Sword Paradox \ud83e\udd2f.mp4",
+ "captions": 65,
+ "coverage": 0.841,
+ "dur_median": 0.53,
+ "dur_p10": 0.2,
+ "dur_p90": 1.04,
+ "top_med": 1453,
+ "bottom_med": 1516,
+ "box_h_med": 66,
+ "centre_y_med": 1484,
+ "centre_x_med": 539,
+ "width_med": 476,
+ "width_max": 783,
+ "per_10s": 14.29
+}

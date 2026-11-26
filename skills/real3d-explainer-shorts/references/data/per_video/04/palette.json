@@ -1,0 +1,44 @@
+{
+ "video": "04 - 158M Views - How Long Are Your Blood Vessels? \ud83e\udd14.mp4",
+ "palette": [
+  {
+   "hex": "#57C7FD",
+   "share": 0.23
+  },
+  {
+   "hex": "#497D1B",
+   "share": 0.192
+  },
+  {
+   "hex": "#040505",
+   "share": 0.125
+  },
+  {
+   "hex": "#E2D3B0",
+   "share": 0.119
+  },
+  {
+   "hex": "#92968B",
+   "share": 0.105
+  },
+  {
+   "hex": "#184066",
+   "share": 0.1
+  },
+  {
+   "hex": "#2AA7F1",
+   "share": 0.081
+  },
+  {
+   "hex": "#B55034",
+   "share": 0.046
+  }
+ ],
+ "backdrop": "#013236",
+ "backdrop_frames": 0.2,
+ "L_mean": 53.4,
+ "L_p5": 26.7,
+ "L_p95": 77.5,
+ "sat_mean": 0.556,
+ "b_mean": -0.4
+}

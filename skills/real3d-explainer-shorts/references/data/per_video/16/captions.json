@@ -1,0 +1,16 @@
+{
+ "video": "16 - 112M Views - How This Expensive Wood Is Made \ud83e\udd14.mp4",
+ "captions": 41,
+ "coverage": 0.95,
+ "dur_median": 0.73,
+ "dur_p10": 0.27,
+ "dur_p90": 1.2,
+ "top_med": 1470,
+ "bottom_med": 1540,
+ "box_h_med": 58,
+ "centre_y_med": 1504,
+ "centre_x_med": 539,
+ "width_med": 381,
+ "width_max": 675,
+ "per_10s": 13.44
+}

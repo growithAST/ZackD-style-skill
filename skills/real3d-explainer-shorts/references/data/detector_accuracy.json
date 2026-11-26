@@ -1,0 +1,1 @@
+{"tp": 56, "fp": 38, "fn": 10, "precision": 0.6, "recall": 0.85, "missed_by_type": {"whip": 6, "dissolve": 3, "hard": 1}}

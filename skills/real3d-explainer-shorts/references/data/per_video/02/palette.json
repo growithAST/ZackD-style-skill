@@ -1,0 +1,44 @@
+{
+ "video": "02 - 216M Views - How Splinters Get Unstuck \ud83d\ude32.mp4",
+ "palette": [
+  {
+   "hex": "#41A5E3",
+   "share": 0.234
+  },
+  {
+   "hex": "#E68B73",
+   "share": 0.17
+  },
+  {
+   "hex": "#D96844",
+   "share": 0.164
+  },
+  {
+   "hex": "#E33513",
+   "share": 0.11
+  },
+  {
+   "hex": "#2287BF",
+   "share": 0.109
+  },
+  {
+   "hex": "#A13116",
+   "share": 0.083
+  },
+  {
+   "hex": "#EDBEB1",
+   "share": 0.08
+  },
+  {
+   "hex": "#362019",
+   "share": 0.05
+  }
+ ],
+ "backdrop": "#2DA0DB",
+ "backdrop_frames": 0.14,
+ "L_mean": 58.1,
+ "L_p5": 34.3,
+ "L_p95": 78.1,
+ "sat_mean": 0.663,
+ "b_mean": 11.1
+}

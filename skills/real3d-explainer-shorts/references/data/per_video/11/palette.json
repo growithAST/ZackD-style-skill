@@ -1,0 +1,44 @@
+{
+ "video": "11 - 123M Views - Bone Grafting Explained \ud83e\udd14.mp4",
+ "palette": [
+  {
+   "hex": "#F5F5F4",
+   "share": 0.264
+  },
+  {
+   "hex": "#4E3735",
+   "share": 0.152
+  },
+  {
+   "hex": "#D9DADA",
+   "share": 0.145
+  },
+  {
+   "hex": "#C3AF8A",
+   "share": 0.111
+  },
+  {
+   "hex": "#D15675",
+   "share": 0.098
+  },
+  {
+   "hex": "#ECE0A6",
+   "share": 0.088
+  },
+  {
+   "hex": "#9D354F",
+   "share": 0.078
+  },
+  {
+   "hex": "#897A5E",
+   "share": 0.064
+  }
+ ],
+ "backdrop": null,
+ "backdrop_frames": 0.0,
+ "L_mean": 71.2,
+ "L_p5": 25.1,
+ "L_p95": 98.5,
+ "sat_mean": 0.235,
+ "b_mean": 7.8
+}

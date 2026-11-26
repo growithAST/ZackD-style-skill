@@ -1,0 +1,44 @@
+{
+ "video": "06 - 140M Views - An Island Of Toenail Clippings? \ud83e\udd2e.mp4",
+ "palette": [
+  {
+   "hex": "#3580A2",
+   "share": 0.151
+  },
+  {
+   "hex": "#8593AC",
+   "share": 0.148
+  },
+  {
+   "hex": "#0D3A2A",
+   "share": 0.139
+  },
+  {
+   "hex": "#C0B8B9",
+   "share": 0.135
+  },
+  {
+   "hex": "#3D5C5C",
+   "share": 0.135
+  },
+  {
+   "hex": "#EEE9E9",
+   "share": 0.127
+  },
+  {
+   "hex": "#8B7761",
+   "share": 0.107
+  },
+  {
+   "hex": "#33E9F4",
+   "share": 0.057
+  }
+ ],
+ "backdrop": "#2689AC",
+ "backdrop_frames": 0.01,
+ "L_mean": 56.9,
+ "L_p5": 24.2,
+ "L_p95": 87.1,
+ "sat_mean": 0.412,
+ "b_mean": -4.1
+}

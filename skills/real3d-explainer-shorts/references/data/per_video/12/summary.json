@@ -1,0 +1,18 @@
+{
+ "video": "12 - 120M Views - Saws That Stop For Fingers \ud83d\ude31 (How?).mp4",
+ "fps": 29.97002997002997,
+ "frames": 896,
+ "duration": 29.9,
+ "shots": 2,
+ "cuts_hard": 0,
+ "cuts_check": 0,
+ "cuts_flash": 0,
+ "cuts_whip": 0,
+ "cuts_flip": 1,
+ "relights": 0,
+ "shot_mean": 14.95,
+ "shot_median": 14.95,
+ "shot_min": 6.77,
+ "shot_max": 23.12,
+ "cuts_per_10s": 0.33
+}

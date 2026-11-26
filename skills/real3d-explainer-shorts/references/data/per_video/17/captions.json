@@ -1,0 +1,16 @@
+{
+ "video": "17 - 110M Views - Stuck In A Water Slide \ud83d\ude28.mp4",
+ "captions": 39,
+ "coverage": 0.982,
+ "dur_median": 0.8,
+ "dur_p10": 0.47,
+ "dur_p90": 1.13,
+ "top_med": 1470,
+ "bottom_med": 1540,
+ "box_h_med": 70,
+ "centre_y_med": 1505,
+ "centre_x_med": 540,
+ "width_med": 363,
+ "width_max": 673,
+ "per_10s": 12.64
+}

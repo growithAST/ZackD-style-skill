@@ -1,0 +1,44 @@
+{
+ "video": "09 - 129M Views - This Magic Trick EXPLAINED \ud83d\ude31 (America's Got Talent).mp4",
+ "palette": [
+  {
+   "hex": "#070407",
+   "share": 0.483
+  },
+  {
+   "hex": "#26191F",
+   "share": 0.172
+  },
+  {
+   "hex": "#312651",
+   "share": 0.09
+  },
+  {
+   "hex": "#74433D",
+   "share": 0.069
+  },
+  {
+   "hex": "#B66B50",
+   "share": 0.069
+  },
+  {
+   "hex": "#EFF0F3",
+   "share": 0.062
+  },
+  {
+   "hex": "#CAB3B7",
+   "share": 0.036
+  },
+  {
+   "hex": "#565B9E",
+   "share": 0.02
+  }
+ ],
+ "backdrop": "#030101",
+ "backdrop_frames": 0.4,
+ "L_mean": 20.2,
+ "L_p5": 2.6,
+ "L_p95": 74.6,
+ "sat_mean": 0.441,
+ "b_mean": -1.2
+}

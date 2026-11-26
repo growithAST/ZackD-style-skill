@@ -1,0 +1,44 @@
+{
+ "video": "01 - 255M Views - How Stitches Work \ud83d\ude2f.mp4",
+ "palette": [
+  {
+   "hex": "#DAA491",
+   "share": 0.174
+  },
+  {
+   "hex": "#95624B",
+   "share": 0.164
+  },
+  {
+   "hex": "#664536",
+   "share": 0.161
+  },
+  {
+   "hex": "#BE856D",
+   "share": 0.146
+  },
+  {
+   "hex": "#4A2618",
+   "share": 0.127
+  },
+  {
+   "hex": "#9CD9FE",
+   "share": 0.122
+  },
+  {
+   "hex": "#E6C6C1",
+   "share": 0.073
+  },
+  {
+   "hex": "#63B5F9",
+   "share": 0.033
+  }
+ ],
+ "backdrop": null,
+ "backdrop_frames": 0.0,
+ "L_mean": 55.4,
+ "L_p5": 22.1,
+ "L_p95": 83.2,
+ "sat_mean": 0.445,
+ "b_mean": 10.8
+}

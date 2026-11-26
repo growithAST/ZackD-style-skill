@@ -1,0 +1,44 @@
+{
+ "video": "17 - 110M Views - Stuck In A Water Slide \ud83d\ude28.mp4",
+ "palette": [
+  {
+   "hex": "#A6C4C4",
+   "share": 0.178
+  },
+  {
+   "hex": "#96E081",
+   "share": 0.167
+  },
+  {
+   "hex": "#81C634",
+   "share": 0.155
+  },
+  {
+   "hex": "#908C90",
+   "share": 0.124
+  },
+  {
+   "hex": "#1046A2",
+   "share": 0.113
+  },
+  {
+   "hex": "#467FD3",
+   "share": 0.098
+  },
+  {
+   "hex": "#D94B1F",
+   "share": 0.089
+  },
+  {
+   "hex": "#3F452B",
+   "share": 0.076
+  }
+ ],
+ "backdrop": "#9DC0B8",
+ "backdrop_frames": 0.54,
+ "L_mean": 62.4,
+ "L_p5": 35.5,
+ "L_p95": 84.4,
+ "sat_mean": 0.548,
+ "b_mean": 9.8
+}

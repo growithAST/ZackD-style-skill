@@ -1,0 +1,18 @@
+{
+ "video": "09 - 129M Views - This Magic Trick EXPLAINED \ud83d\ude31 (America's Got Talent).mp4",
+ "fps": 29.97002997002997,
+ "frames": 995,
+ "duration": 33.2,
+ "shots": 16,
+ "cuts_hard": 12,
+ "cuts_check": 0,
+ "cuts_flash": 0,
+ "cuts_whip": 1,
+ "cuts_flip": 2,
+ "relights": 1,
+ "shot_mean": 2.07,
+ "shot_median": 1.9,
+ "shot_min": 0.17,
+ "shot_max": 5.54,
+ "cuts_per_10s": 4.52
+}
